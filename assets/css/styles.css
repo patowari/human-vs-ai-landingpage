@@ -1527,14 +1527,20 @@ tr:last-child td {
   }
 
   .hero {
-    min-height: calc(100svh - 72px);
-    display: flex;
-    align-items: center;
-    padding-bottom: 48px;
+    min-height: auto;
+    display: block;
+    align-items: flex-start;
+    padding-top: 38px;
+    padding-bottom: 310px;
   }
 
   .hero-copy {
     max-width: 100%;
+    padding-bottom: 0;
+  }
+
+  .hero-note {
+    display: none;
   }
 
   .hero::before {
@@ -1558,13 +1564,15 @@ tr:last-child td {
 
   .hero-video-background,
   .page-hero .hero-video-background {
-    inset: 0;
+    inset: auto 0 0;
     width: 100%;
-    height: 100%;
+    height: 310px;
     object-fit: contain;
-    object-position: center 72%;
+    object-position: center;
     opacity: 1;
-    transform: scale(1.02);
+    transform: scale(1.68);
+    transform-origin: center center;
+    filter: drop-shadow(0 16px 24px rgba(0,0,0,.2));
   }
 
   .hero-hands-video {
@@ -1572,16 +1580,18 @@ tr:last-child td {
   }
 
   .page-hero {
-    min-height: clamp(560px, calc(100svh - 72px), 760px);
+    min-height: auto;
     align-items: flex-start;
+    padding-top: 44px;
+    padding-bottom: 330px;
   }
 
   .page-hero::before {
-    background: linear-gradient(180deg, rgba(247,247,244,.88) 0%, rgba(247,247,244,.52) 48%, rgba(247,247,244,.03) 100%);
+    background: linear-gradient(180deg, rgba(247,247,244,.96) 0%, rgba(247,247,244,.9) 48%, rgba(247,247,244,.32) 68%, rgba(247,247,244,.04) 100%);
   }
 
   .hero::after {
-    background: linear-gradient(180deg, rgba(247,247,244,.86) 0%, rgba(247,247,244,.48) 48%, rgba(247,247,244,.02) 100%);
+    background: radial-gradient(circle at 50% 83%, rgba(242,138,0,.12), transparent 28%), linear-gradient(180deg, rgba(247,247,244,.98) 0%, rgba(247,247,244,.94) 53%, rgba(247,247,244,.18) 72%, rgba(247,247,244,.02) 100%);
   }
 
   .floating-card {
@@ -1738,9 +1748,12 @@ tr:last-child td {
   .ambient-video { object-position: 62% center; }
   .hero-video-background,
   .page-hero .hero-video-background {
-    object-position: center 78%;
-    transform: scale(1.08);
+    height: 285px;
+    object-position: center;
+    transform: scale(1.78);
   }
+  .hero { padding-bottom: 285px; }
+  .page-hero { padding-bottom: 305px; }
 }
 
 @media (max-width: 350px) {
@@ -1752,6 +1765,13 @@ tr:last-child td {
   .hero-copy .display-title { font-size: 36px; }
   .page-title { font-size: 33px; }
   .footer-title { font-size: 30px; }
+  .hero { padding-bottom: 255px; }
+  .page-hero { padding-bottom: 275px; }
+  .hero-video-background,
+  .page-hero .hero-video-background {
+    height: 255px;
+    transform: scale(1.82);
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {

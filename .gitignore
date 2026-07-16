@@ -1,5 +1,30 @@
-assests/conclusions-bg - Copy.mp4
-assests/conluctions.mov
-assests/hand-of-a-robot-and-hand-of-a-girl-in-one-handshak-2025-12-17-10-33-26-utc
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
 
-assests/hand.mov
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+~$*
+
+# Local development
+node_modules/
+dist/
+.cache/
+
+# Large source videos (keep optimized web assets)
+assets/*.mov
+assets/* - Copy.mp4
+
+# Keep these production-ready videos tracked
+!assets/hand.webm
+!assets/hand-mobile.mp4
+!assets/conclusions-bg.mp4
