@@ -8,7 +8,8 @@ Desktop.ini
 .idea/
 *.swp
 *.swo
-
+sent
+sent.zip
 # Logs and temporary files
 *.log
 *.tmp
